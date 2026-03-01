@@ -548,3 +548,222 @@ footer {
   font-size: 16px;
   color: var(--dark);
 }
+
+
+/* ================= RESPONSIVE DESIGN ================= */
+
+@media (max-width: 1024px) {
+
+  /* NAVBAR */
+  nav {
+    padding: 15px 6%;
+  }
+
+  nav ul {
+    gap: 20px;
+  }
+
+  /* HERO */
+  .home {
+    padding: 160px 6% 100px;
+  }
+
+  .home-text h1 {
+    font-size: 48px;
+  }
+
+  .home-text h2 {
+    font-size: 22px;
+  }
+
+  .home-image img {
+    width: 320px;
+  }
+
+  /* EXPERIENCE */
+  .experience-card {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 35px;
+    gap: 30px;
+  }
+
+  .exp-left {
+    width: 100%;
+  }
+
+  .exp-right {
+    width: 100%;
+  }
+
+  /* EDUCATION */
+  .education-container {
+    gap: 30px;
+  }
+
+  /* SKILLS */
+  .skills-container {
+    gap: 30px;
+  }
+
+  /* ACHIEVEMENTS */
+  .achievements-container {
+    gap: 30px;
+  }
+
+}
+
+
+@media (max-width: 768px) {
+
+  /* HERO */
+  .home-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .home-text h1 {
+    font-size: 38px;
+  }
+
+  .home-text h2 {
+    font-size: 20px;
+  }
+
+  .home-text p {
+    font-size: 16px;
+  }
+
+  .home-image img {
+    width: 250px;
+  }
+
+  /* SECTION */
+  .section {
+    padding: 80px 6%;
+  }
+
+  /* EXPERIENCE */
+  .experience-card {
+    padding: 30px;
+  }
+
+  .exp-left {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .company-logo {
+    width: 60px;
+    height: 60px;
+  }
+
+  /* EDUCATION */
+  .edu-image img {
+    height: 180px;
+  }
+
+  /* PROJECTS */
+  .project-card {
+    padding: 20px;
+  }
+
+  /* SKILLS */
+  .skill-category {
+    padding: 25px;
+  }
+
+  .skill-tags span {
+    font-size: 13px;
+  }
+
+  /* ACHIEVEMENTS */
+  .achievement-image img {
+    height: 180px;
+  }
+
+  .achievement-content h3 {
+    font-size: 18px;
+  }
+
+}
+
+
+@media (max-width: 480px) {
+
+  /* NAVBAR */
+  nav {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px 5%;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  /* HERO */
+  .home {
+    padding: 140px 5% 80px;
+  }
+
+  .home-text h1 {
+    font-size: 30px;
+  }
+
+  .home-text h2 {
+    font-size: 18px;
+  }
+
+  .home-text p {
+    font-size: 15px;
+  }
+
+  .buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .btn,
+  .btn-outline {
+    width: 100%;
+    text-align: center;
+  }
+
+  /* EXPERIENCE */
+  .experience-card {
+    padding: 25px;
+  }
+
+  .exp-text h3 {
+    font-size: 18px;
+  }
+
+  .company-line {
+    font-size: 15px;
+  }
+
+  .duration {
+    font-size: 14px;
+  }
+
+  /* EDUCATION */
+  .education-card {
+    border-radius: 20px;
+  }
+
+  /* PROJECTS */
+  .project-card img {
+    height: auto;
+  }
+
+  /* CONTACT */
+  .contact-box input,
+  .contact-box textarea {
+    font-size: 13px;
+  }
+
+}
